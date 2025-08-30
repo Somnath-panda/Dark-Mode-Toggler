@@ -1,0 +1,30 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: background-color 0.4s ease, color 0.4s ease; /* for smooth fade */
+}
+#btn{
+ background: linear-gradient(135deg, #ffffff, #e6e6e6);
+  border: 2px solid #333;
+  border-radius: 50px;
+  width: 90px;
+  height: 60px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease; /* for smoother & includes text/border */
+  
+}
+
+body.dark-mode {
+    background-color: black;
+    border-color: white;
+    color:white;
+}
+body.dark-mode #btn {
+    background: linear-gradient(135deg, #222, #444);
+    border-color: white;
+    color: white;
+}
